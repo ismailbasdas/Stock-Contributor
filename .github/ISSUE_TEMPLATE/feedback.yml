@@ -1,0 +1,31 @@
+name: Message or feedback · Mesaj ve öneri
+description: Bir fikir paylaş veya sorun bildir · Suggest an improvement or report a problem
+title: "[Feedback] "
+assignees:
+  - ismailbasdas
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Herkese açık / Public.** Gerçek kayıtlar, kişisel bilgiler, bağlantılar, ekran görüntüleri ve günlük dosyaları ekleme. Use fictional examples only. Keep personal details, links, screenshots and logs out of this issue.
+  - type: dropdown
+    id: subject
+    attributes:
+      label: Konu / Topic
+      options:
+        - Question / Soru
+        - Tasarım / Design
+        - Özellik önerisi / Feature request
+        - Kullanım kolaylığı / Usability
+        - Hata / Bug
+        - Diğer / Other
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: Message to the maintainer / Proje sahibine mesaj
+      description: Ask a question or describe your idea. / Sorunu veya önerini yaz.
+      placeholder: Örneğin, ödeme geçmişini yıla göre filtrelemek isterim. / I would like to filter payouts by year.
+    validations:
+      required: true

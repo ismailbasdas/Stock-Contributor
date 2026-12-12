@@ -1,0 +1,48 @@
+name: Beta erişimi · Beta access
+description: Kapalı betaya ilgi bildir · Register interest in the closed beta
+title: "[Beta] "
+assignees:
+  - ismailbasdas
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Bu kayıt herkese açıktır.** E-posta, kullanıcı bilgisi, hesap numarası, ödeme bilgisi veya ekran görüntüsü ekleme. Başvurular ayrı ayrı incelenir. Bu form otomatik erişim sağlamaz.
+        
+        **This issue is public.** Do not add contact details, account information, payments or screenshots. Requests are reviewed individually and do not guarantee access.
+  - type: dropdown
+    id: focus
+    attributes:
+      label: Öncelikle neyi denemek istersin? / What would you test first?
+      options:
+        - Satış bildirimleri / Sale alerts
+        - Kazanç raporları / Earnings reports
+        - Ödeme geçmişi / Payout history
+        - Portfolyo / Portfolio
+        - İstatistikler / Statistics
+        - Genel kullanım / General experience
+    validations:
+      required: true
+  - type: dropdown
+    id: android
+    attributes:
+      label: Android sürümü / Android version
+      options:
+        - Android 8–10
+        - Android 11–13
+        - Android 14–15
+        - Android 16+
+        - Bilmiyorum / Unsure
+  - type: input
+    id: message
+    attributes:
+      label: Message to the maintainer / Proje sahibine mesaj
+      description: Public and optional. Do not post contact details. / Herkese açık ve isteğe bağlı. İletişim bilgisi yazma.
+      placeholder: I would like to test alerts while my phone is locked.
+  - type: checkboxes
+    id: public
+    attributes:
+      label: Görünürlük / Visibility
+      options:
+        - label: Bu kaydın herkese açık olduğunu biliyorum. / I understand this issue is public.
+          required: true
