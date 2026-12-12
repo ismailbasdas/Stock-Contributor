@@ -14,6 +14,14 @@ Bu sayfada uygulamayı tanıtıyor ve beta için talep topluyoruz. APK ve kaynak
 
 > **GitHub talepleri herkese açıktır.** GitHub kullanıcı adın ve yazdıkların görünür. E-posta, Adobe hesabı, portfolyo bağlantısı, gerçek dosya numarası, kazanç tutarı veya ekran görüntüsü paylaşma. Talepleri GitHub üzerinden takip edebilirsin.
 
+## Satış bildiriminden görselin ayrıntılarına
+
+![Örnek Android bildiriminde 4,20 dolar artış, ardından satılan deniz feneri fotoğrafı ve yaklaşık 168 TL karşılığı](assets/sale-alerts.png)
+
+Adobe Stock’taki kullanılabilir kazancın arttığında çalacak sesi altı seçenek arasından seç. **Bugünkü satışlar** ekranında hangi dosyaların satıldığını ve her birinin ne kadar kazandırdığını gör. Fotoğrafa dokunarak o ayki satışlarına ve toplam indirme sayısına ulaş.
+
+Dolar tutarının altında **TL, avro veya Brezilya reali** karşılığını da görebilirsin. Bu kurgusal örnekte deniz feneri fotoğrafı **4,20 dolar** kazandırdı. Örnek kurla karşılığı yaklaşık **168 TL**. Tutarları gizlesen de sesli bildirim alabilirsin.
+
 ## Uygulamaya göz at
 
 Aşağıdaki ekran taslaklarında yapay zekâyla oluşturulmuş örnek görseller ve tamamen kurgusal kayıtlar kullanıldı. Gerçek kullanıcı verisi içermezler.

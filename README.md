@@ -14,6 +14,14 @@ We're collecting interest and feedback. Requests are reviewed individually and d
 
 > GitHub issues are public. Your GitHub username and responses are visible. Leave out email addresses, account details, portfolio links, real asset IDs, earnings and screenshots. Follow your issue for updates.
 
+## From sale alert to photo preview
+
+![A sample Android sound alert for a $4.20 increase, followed by the sold lighthouse photo and its estimated value of 168 TRY](assets/sale-alerts.png)
+
+Choose one of six sounds for increases in your available Adobe Stock earnings. Open **Today’s sales** to see which files sold and how much each earned. Tap a thumbnail to see that file’s monthly sales and total downloads.
+
+Keep the original USD amount in view and add an estimate in **TRY, EUR or BRL**. In this fictional example, the lighthouse photo earned **$4.20**, or about **₺168.00** at the sample rate. You can hide amounts and still hear the alert.
+
 ## Preview
 
 These mockups use AI-generated sample images, fictional IDs and invented financial data.
